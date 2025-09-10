@@ -1,0 +1,31 @@
+
+
+public class array {
+    public static void main(String[] args) {
+        // // int num[]={3,5,7,9};
+        // int num[]=new int[4];
+        // System.out.println(num[0]);
+        // int num[][]=new int[3][4];
+        // for(int i=0;i<3;i++){
+        //     for(int j=0;j<3;j++){
+        //         num[i][j]=(int)(Math.random()*100);
+        //         System.out.println(num[i][j]+" ");
+        //     }System.out.println();
+        // }
+
+
+StringBuffer sb=new StringBuffer("Navin");
+sb.append(" Readdy");
+System.out.println(sb);
+Sb.deleterCharAt(2);
+
+System.out.println();
+
+
+
+
+
+
+
+    }
+}
